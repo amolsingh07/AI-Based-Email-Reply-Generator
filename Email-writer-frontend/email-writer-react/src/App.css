@@ -1,0 +1,28 @@
+/* -----------------------------------------------------------
+   GLOBAL STYLE FIXES FOR ALIGNMENT
+   Targets the unique class of your injected button.
+------------------------------------------------------------ */
+
+/* Ensure the button aligns vertically with the other tools */
+.ai-reply-button {
+    /* Use a standard block display */
+    display: block !important; 
+    
+    /* Center the text and icons (if any) within the button */
+    text-align: center; 
+    
+    /* Ensure the button does not shrink or grow unexpectedly */
+    flex-shrink: 0;
+    
+    /* Reset height/padding to match the default Gmail button height (T-I) */
+    height: 36px; 
+    line-height: 36px; 
+    padding: 0 10px; /* Adjust horizontal padding as needed */
+    
+    /* IMPORTANT: Force vertical alignment, which is the main alignment issue in Gmail's flex containers */
+    align-self: center !important; 
+    
+    /* Adjust margin to match the spacing between Gmail's buttons */
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+}
